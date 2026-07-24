@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Findings</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container-fluid">
+        <h3 class="text-white">☁️ Cloud Security Auditor</h3>
+
+        <div>
+            <a href="dashboard.html" class="btn btn-primary">Dashboard</a>
+            <a href="reports.html" class="btn btn-success">Reports</a>
+            <a href="settings.html" class="btn btn-info text-white">Settings</a>
+            <a href="index.html" class="btn btn-warning">Logout</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container mt-4">
+
+    <h2 class="mb-3">Security Findings</h2>
+
+    <input
+        type="text"
+        id="searchInput"
+        class="form-control mb-3"
+        placeholder="Search AWS Service..."
+        onkeyup="searchTable()">
+
+    <table class="table table-bordered table-hover" id="findingsTable">
+
+        <thead class="table-dark">
+            <tr>
+                <th>Service</th>
+                <th>Finding</th>
+                <th>Severity</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>S3</td>
+                <td>Public Bucket</td>
+                <td><span class="badge bg-danger">High</span></td>
+                <td>Open</td>
+            </tr>
+
+            <tr>
+                <td>IAM</td>
+                <td>MFA Disabled</td>
+                <td><span class="badge bg-warning text-dark">Medium</span></td>
+                <td>Review</td>
+            </tr>
+
+            <tr>
+                <td>EC2</td>
+                <td>SSH Port Open</td>
+                <td><span class="badge bg-warning text-dark">Medium</span></td>
+                <td>Review</td>
+            </tr>
+
+            <tr>
+                <td>CloudTrail</td>
+                <td>Logging Enabled</td>
+                <td><span class="badge bg-success">Low</span></td>
+                <td>Secure</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

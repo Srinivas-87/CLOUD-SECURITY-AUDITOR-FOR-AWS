@@ -1,0 +1,26 @@
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Node Modules (if used later)
+node_modules/
+
+# Environment Files
+.env
+
+# Build Folder
+dist/
+build/
